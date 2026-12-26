@@ -1,0 +1,457 @@
+{
+ "models/basics/first_model.py": {
+  "source": "chapters/example.md",
+  "kind": "executed",
+  "expected": {
+   "objective": 1500,
+   "x": 0,
+   "y": 30
+  }
+ },
+ "models/basics/intersecting_lines.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "note": "The relaxed point is given in the text.",
+  "expected": {
+   "integer": "INFEASIBLE",
+   "relaxed_x": 1.33333333333
+  }
+ },
+ "models/basics/knapsack.py": {
+  "source": "chapters/intro.md",
+  "kind": "executed",
+  "expected": {
+   "objective": 1161
+  }
+ },
+ "models/basics/lexicographic_objectives.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "expected": {
+   "first_objective": 4000,
+   "second_objective": 4400
+  }
+ },
+ "models/basics/negated_literals.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "expected": {
+   "objective": 0,
+   "x": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "models/constraints/abs_min_max.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "note": "objective added on both sides",
+  "expected": {
+   "objective": 300
+  }
+ },
+ "models/constraints/all_different.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "note": "objectives added on both sides",
+  "expected": {
+   "xyz": 297,
+   "with_offsets": 30
+  }
+ },
+ "models/constraints/allowed_assignments.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "expected": {
+   "allowed": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ]
+   ],
+   "forbidden": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ "models/constraints/arithmetic.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "note": "objective added on both sides",
+  "expected": {
+   "objective": 10000
+  }
+ },
+ "models/constraints/automaton.py": {
+  "source": "chapters/advanced_modelling.md",
+  "kind": "executed",
+  "expected": {
+   "words": [
+    [
+     0,
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2,
+     0
+    ]
+   ]
+  }
+ },
+ "models/constraints/conditional_constraints.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "expected": {
+   "load_0": 30,
+   "load_60": 40,
+   "load_90": 80
+  }
+ },
+ "models/constraints/element.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "note": "objective added on both sides",
+  "expected": {
+   "objective": 302,
+   "index": 2
+  }
+ },
+ "models/constraints/expression_domain.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "note": "objective added on both sides",
+  "expected": {
+   "objective": 80
+  }
+ },
+ "models/constraints/graph_coloring.py": {
+  "source": "examples/add_all_different.ipynb",
+  "kind": "executed",
+  "note": "8 caves with 8 nodes instead of 35",
+  "expected": {
+   "objective": 6
+  }
+ },
+ "models/constraints/inverse.py": {
+  "source": "chapters/modelling.md",
+  "kind": "executed",
+  "note": "objective added on both sides",
+  "expected": {
+   "objective": 182
+  }
+ },
+ "models/constraints/piecewise_linear.py": {
+  "source": "chapters/advanced_modelling.md, chapters/coding_patterns.md",
+  "kind": "published",
+  "note": "output printed in the chapter; the code needs the package cpsat-utils",
+  "expected": {
+   "objective": 1120,
+   "amount": {
+    "component1": 930,
+    "component2": 1200,
+    "component3": 870,
+    "product1": 210,
+    "product2": 150
+   }
+  }
+ },
+ "models/constraints/reservoir_nurses.py": {
+  "source": "examples/add_reservoir.ipynb, chapters/advanced_modelling.md",
+  "kind": "derived",
+  "note": "objective added on both sides; the notebook's model attains the value, a CP-SAT model with one literal per nurse and shift proves that fewer nurses are not enough",
+  "expected": {
+   "objective": 11
+  }
+ },
+ "models/constraints/reservoir_production.py": {
+  "source": "chapters/advanced_modelling.md",
+  "kind": "executed",
+  "expected": {
+   "objective": 30
+  }
+ },
+ "models/mathopt/set_cover.py": {
+  "source": "chapters/mathopt.md",
+  "kind": "executed",
+  "expected": {
+   "objective": 8
+  }
+ },
+ "models/mathopt/stigler_diet.py": {
+  "source": "chapters/mathopt.md",
+  "kind": "executed",
+  "expected": {
+   "objective": 2.18815646862,
+   "servings": {
+    "wheat_flour": 4.43393437777,
+    "milk": 2.57365257661,
+    "cabbage": 0,
+    "beef": 0
+   }
+  }
+ },
+ "models/packing/rectangle_knapsack.py": {
+  "source": "evaluations/packing/solver/knapsack_wo_rotations.py, evaluations/packing/solver/knapsack_with_rotations.py, chapters/advanced_modelling.md",
+  "kind": "executed",
+  "note": "part of instance_1.json in a smaller container",
+  "expected": {
+   "chapter": 2,
+   "without_rotation": 84,
+   "with_rotation": 95
+  }
+ },
+ "models/packing/rectangle_packing.py": {
+  "source": "examples/add_no_overlap_2d.ipynb",
+  "kind": "executed",
+  "note": "Any packing is a solution.",
+  "expected": {
+   "feasible": true
+  }
+ },
+ "models/patterns/facility_location.py": {
+  "source": "evaluations/flp/solve.py",
+  "kind": "executed",
+  "note": "random instance; the relaxations are computed with GLOP",
+  "expected": {
+   "per_pair": 1222,
+   "per_facility": 1222,
+   "per_pair_relaxation": 1222,
+   "per_facility_relaxation": 731.3
+  }
+ },
+ "models/patterns/knapsack_bonus.py": {
+  "source": "chapters/coding_patterns.md",
+  "kind": "derived",
+  "note": "The class in the chapter never adds the capacity constraint and would pack all items (869 on this data). The reference is the upstream class plus that constraint. The bonuses are not upstream data.",
+  "expected": {
+   "objective": 344
+  }
+ },
+ "models/patterns/knapsack_extensions.py": {
+  "source": "chapters/coding_patterns.md",
+  "kind": "executed",
+  "expected": {
+   "original": 9,
+   "without_pair": 6
+  }
+ },
+ "models/patterns/lns_knapsack.py": {
+  "source": "examples/lns_knapsack.ipynb, chapters/lns.md",
+  "kind": "executed",
+  "note": "1000 instead of a million items; the greedy value and the optimum are compared, the search itself is random",
+  "expected": {
+   "greedy": 1788301,
+   "optimum": 3993956,
+   "lns_between_greedy_and_optimum": true
+  }
+ },
+ "models/patterns/multi_objective_knapsack.py": {
+  "source": "chapters/coding_patterns.md, examples/patterns_multi_objective.ipynb",
+  "kind": "executed",
+  "expected": {
+   "value": 309,
+   "least_weight": 165
+  }
+ },
+ "models/patterns/two_knapsacks.py": {
+  "source": "chapters/coding_patterns.md",
+  "kind": "executed",
+  "note": "The constraints and the objective of the sketched class were executed; the capacities are not upstream data.",
+  "expected": {
+   "objective": 326
+  }
+ },
+ "models/routing/circuit.py": {
+  "source": "chapters/advanced_modelling.md",
+  "kind": "executed",
+  "note": "graph of tests/test_circuit.py",
+  "expected": {
+   "objective": 63,
+   "tour": [
+    0,
+    1,
+    3,
+    2
+   ]
+  }
+ },
+ "models/routing/cvrp.py": {
+  "source": "examples/cvrp/cvrp_mtz.py, examples/cvrp/cvrp_multi_circuit.py, examples/cvrp/cvrp_circuit.py",
+  "kind": "executed",
+  "note": "random instance of generate_instance.py with 12 customers",
+  "expected": {
+   "any_fleet": 4816,
+   "limited_fleet": 4816
+  }
+ },
+ "models/routing/multi_tsp.py": {
+  "source": "examples/add_circuit_multi_tour.py",
+  "kind": "executed",
+  "note": "40 instead of 100 nodes",
+  "expected": {
+   "objective": 129
+  }
+ },
+ "models/routing/shortest_path.py": {
+  "source": "chapters/advanced_modelling.md",
+  "kind": "executed",
+  "note": "graph of tests/test_circuit.py",
+  "expected": {
+   "objective": 24,
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  }
+ },
+ "models/routing/tsp.py": {
+  "source": "examples/add_circuit.py, examples/embedding_cpsat/tsp_solver.py, examples/optimization_api/app/solver.py",
+  "kind": "executed",
+  "note": "60 instead of 150 nodes; the first script was executed",
+  "expected": {
+   "objective": 115,
+   "n_nodes": 60
+  }
+ },
+ "models/routing/tsp_budget.py": {
+  "source": "examples/add_circuit_budget.py",
+  "kind": "executed",
+  "note": "40 instead of 100 nodes",
+  "expected": {
+   "objective": 33
+  }
+ },
+ "models/scheduling/conference_room.py": {
+  "source": "examples/add_no_overlap_scheduling.py, chapters/advanced_modelling.md",
+  "kind": "executed",
+  "note": "objective added on both sides",
+  "expected": {
+   "objective": 144
+  }
+ },
+ "models/scheduling/conference_two_rooms.py": {
+  "source": "examples/scheduling_multi_resources.ipynb, chapters/advanced_modelling.md",
+  "kind": "executed",
+  "note": "objective added on both sides",
+  "expected": {
+   "objective": 288
+  }
+ },
+ "models/scheduling/nurse_rostering.py": {
+  "source": "examples/tdd/nurserostering/solver.py, chapters/test_driven_optimization.md",
+  "kind": "executed",
+  "note": "test_fixed_instance of examples/tdd/tests/test_full_instances.py; its docstring shows an older value",
+  "expected": {
+   "objective": -78
+  }
+ }
+}
